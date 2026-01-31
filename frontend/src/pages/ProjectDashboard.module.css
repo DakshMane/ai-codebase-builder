@@ -1,0 +1,275 @@
+.page {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.nav {
+  margin-bottom: 1.5rem;
+}
+
+.nav a {
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.header h1 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 0 0 0.5rem 0;
+}
+
+.meta,
+.repo {
+  font-size: 0.9rem;
+  color: var(--muted);
+  margin: 0 0 0.25rem 0;
+}
+
+.repo a {
+  word-break: break-all;
+}
+
+.muted {
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+h2 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 0 0 0.75rem 0;
+}
+
+.statusSection,
+.codebaseSection {
+  margin-bottom: 1.5rem;
+  padding: 1rem 1.25rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+.codebaseSection .muted {
+  margin-bottom: 0.75rem;
+}
+
+.generateBtn {
+  padding: 0.6rem 1.2rem;
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.generateBtn:hover:not(:disabled) {
+  background: var(--accent-dim);
+}
+
+.generateBtn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.generatedInfo {
+  margin-top: 1rem;
+}
+
+.generatedInfo p {
+  margin: 0 0 0.5rem 0;
+  font-size: 0.9rem;
+}
+
+.downloadLink {
+  display: inline-block;
+  padding: 0.4rem 0.8rem;
+  background: var(--border);
+  border: none;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: inherit;
+  cursor: pointer;
+}
+
+.downloadLink:hover:not(:disabled) {
+  background: var(--accent);
+  color: #fff;
+}
+
+.downloadLink:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.error {
+  color: var(--red);
+  font-size: 0.9rem;
+  margin-top: 0.5rem;
+  margin-bottom: 0;
+}
+
+.statusRow {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.statusLabel {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--muted);
+}
+
+.badge {
+  display: inline-block;
+  padding: 0.25rem 0.6rem;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.onTrack { background: rgba(34, 197, 94, 0.2); color: var(--green); }
+.ahead   { background: rgba(34, 197, 94, 0.15); color: var(--green); }
+.behind  { background: rgba(245, 158, 11, 0.2); color: var(--amber); }
+.blocked { background: rgba(239, 68, 68, 0.2); color: var(--red); }
+
+.refreshBtn {
+  margin-left: auto;
+  padding: 0.5rem 1rem;
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-weight: 500;
+  font-size: 0.9rem;
+}
+
+.refreshBtn:hover:not(:disabled) {
+  background: var(--accent-dim);
+}
+
+.refreshBtn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.statusSection .muted {
+  margin-top: 0.5rem;
+  margin-bottom: 0;
+}
+
+.currentMilestone,
+.advice,
+.blockers,
+.timeline,
+.github {
+  margin-bottom: 1.5rem;
+}
+
+.milestoneCard {
+  padding: 1rem 1.25rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  border-left: 3px solid var(--accent);
+}
+
+.dayRange {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.milestoneCard h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 0.5rem 0 0.75rem 0;
+}
+
+.milestoneCard ul {
+  margin: 0;
+  padding-left: 1.25rem;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.milestoneCard li {
+  margin-bottom: 0.25rem;
+}
+
+.advice .summary {
+  margin: 0 0 0.75rem 0;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.recommendations {
+  margin: 0;
+  padding-left: 1.25rem;
+  font-size: 0.9rem;
+}
+
+.recommendations li {
+  margin-bottom: 0.35rem;
+}
+
+.blockers ul {
+  margin: 0;
+  padding-left: 1.25rem;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.blockers li {
+  margin-bottom: 0.5rem;
+}
+
+.milestoneList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.timelineMilestone {
+  padding: 0.75rem 1rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.timelineMilestone.current {
+  border-color: var(--accent);
+  background: rgba(167, 139, 250, 0.06);
+}
+
+.timelineMilestone .dayRange {
+  font-size: 0.75rem;
+}
+
+.timelineMilestone strong {
+  display: block;
+  margin: 0.25rem 0 0.5rem 0;
+  font-size: 0.95rem;
+}
+
+.timelineMilestone ul {
+  margin: 0;
+  padding-left: 1rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.timelineMilestone li {
+  margin-bottom: 0.15rem;
+}
+
+.github p {
+  margin: 0 0 0.25rem 0;
+  font-size: 0.9rem;
+}
